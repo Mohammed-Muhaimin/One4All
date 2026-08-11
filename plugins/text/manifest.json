@@ -1,0 +1,8 @@
+{
+  "id": "text",
+  "name": "Text Display",
+  "version": "1.0.0",
+  "author": "Core",
+  "icon": "📝",
+  "entry": "plugin.py"
+}

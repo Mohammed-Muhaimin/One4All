@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+Pillow
+Jinja2
+python-multipart
+qrcode[pil]
+requests
+# waveshare-epd is usually installed from source or via apt, but it's available as waveshare-epd on pip too sometimes. 
+# We'll rely on the standard installation for Waveshare.

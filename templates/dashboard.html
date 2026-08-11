@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>One 4 All - Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="dashboard-body">
+    <nav class="glass-nav">
+        <h2>One 4 All</h2>
+        <a href="/logout" class="btn-logout">Logout</a>
+    </nav>
+    
+    <main class="dashboard-container">
+        <section class="glass-panel plugin-section">
+            <h3>Active Plugins</h3>
+            <p class="subtitle">Select a plugin to cast to the e-paper display</p>
+            
+            <!-- Dynamically populated from backend -->
+            <div class="plugin-grid">
+                {% for plugin in plugins %}
+                <button class="plugin-card" onclick="window.location.href='/plugin/{{ plugin.id }}'">
+                    <div class="icon">{{ plugin.icon | default('🧩') }}</div>
+                    <h4>{{ plugin.name }}</h4>
+                </button>
+                {% endfor %}
+                {% if not plugins %}
+                <p>No plugins loaded.</p>
+                {% endif %}
+            </div>
+        </section>
+        
+        <section class="glass-panel settings-section">
+            <h3>Display Status</h3>
+            <div class="status-indicator active">
+                <div class="dot"></div> Online
+            </div>
+            <button class="btn-secondary" onclick="alert('Refreshing...')">Force Refresh E-paper</button>
+        </section>
+    </main>
+</body>
+</html>

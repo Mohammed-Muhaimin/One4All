@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>One 4 All - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="login-body">
+    <div class="glass-panel login-panel">
+        <h1>One 4 All</h1>
+        <p class="subtitle">Remote Access</p>
+        
+        <script>
+            // Check URL for error
+            const urlParams = new URLSearchParams(window.location.search);
+            if(urlParams.get('error') === '1') {
+                document.write('<div class="error-msg">Incorrect Password</div>');
+            }
+        </script>
+
+        <form action="/login" method="POST">
+            <div class="input-group">
+                <input type="password" name="password" id="password" required placeholder=" ">
+                <label for="password">Password</label>
+            </div>
+            <button type="submit" class="btn-primary">Connect</button>
+        </form>
+    </div>
+</body>
+</html>
