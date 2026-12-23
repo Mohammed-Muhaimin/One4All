@@ -14,7 +14,7 @@
 
 <br/>
 
-[About](#about) • [Key Features](#key-features) • [Architecture](#architecture) • [Project Structure](#project-structure) • [Quickstart](#quickstart) • [API Reference](#api-reference) • [Tech Stack](#tech-stack)
+[About](#about) • [Key Features](#key-features) • [Architecture](#architecture) • [Project Structure](#project-structure) • [Quickstart](#quickstart) • [API Reference](#api-reference) • [Tech Stack](#tech-stack) • [Support & Contributing](#support-and-contributing)
 
 </div>
 
@@ -194,6 +194,22 @@ After boot, scan the QR code rendered on the e-paper screen from your phone or n
 - Persistent SQLite storage for settings and uploaded media
 - Plugin enable/disable toggles and hot-reload developer mode
 - Support for additional Waveshare display sizes and drivers
+
+---
+
+## Support and Contributing
+
+One4All is built around a long-term vision: creating a community-driven, modular platform for e-paper devices that can grow to support any feature over time. Every capability is designed to live as an independent module so that users can freely opt in or opt out of plugins and run only what they need.
+
+If you believe in this idea and want to help make One4All bigger, contributions of all sizes are welcome:
+
+- **Build New Modules**: Create standalone plugins inside `plugins/` for features like weather, calendars, dashboards, RSS feeds, notes, drawing, or system monitors without touching core code.
+- **Expand Hardware Support**: Test and submit drivers or layout improvements for additional Waveshare e-paper sizes, refresh modes, and Raspberry Pi models.
+- **Improve Core Modularity**: Help evolve the plugin loader with opt-in/opt-out toggles, hot-reloading, configuration panels, and shared storage APIs.
+- **Report Bugs and Share Ideas**: Open an issue to suggest new modules, report bugs, or discuss architecture decisions.
+- **Spread the Word**: Star the repository and share One4All with makers, developers, and Raspberry Pi enthusiasts who want an open, extensible e-paper OS.
+
+To contribute, fork the repository, create a feature branch, test your changes in mock mode or on hardware, and open a pull request.
 
 ---
 
